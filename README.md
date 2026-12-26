@@ -2,7 +2,7 @@
 
 <img src="./header.svg?v=f0964ce5" width="100%" alt="Pedro Lucas · Bereshit Host" />
 
-### ⚡ Java · Infraestrutura de Hosts · Bots · Sites & Plataformas
+### Java ☕︎ · Infraestrutura de Hosts · Bots · Sites & Plataformas
 
 </div>
 

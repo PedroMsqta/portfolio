@@ -98,3 +98,15 @@ Sou **Pedro Lucas**, desenvolvedor com foco em **Java** e fundador da **Bereshit
 ![GitHub Followers](https://img.shields.io/github/followers/PedroMsqta?label=FOLLOWERS&style=for-the-badge&color=7c3aed)
 
 </div>
+## 🤝 Como Apoiar & Participar
+
+* ⭐ **Star** — Deixe uma estrela se esse perfil ou a stack te ajudou de alguma forma.
+* 👤 **Follow** — Siga `PedroMsqta` para acompanhar os próximos updates e projetos.
+* 👁️ **Watch** — Ative as notificações para receber avisos de mudanças no repositório.
+* 🍴 **Fork** — Faça fork se quiser reaproveitar referências, estruturas ou bases.
+* 💬 **Issues** — Abra uma issue com feedback, sugestões de melhoria, bugs ou dúvidas técnicas.
+* ☁️ **Bereshit Host & Store** — Confira planos, bots, APIs e atendimento exclusivo por mensagem.
+
+---
+
+@autor **Pedro Lucas** · Founder of **Bereshit Host** ☁︎

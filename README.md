@@ -10,7 +10,7 @@
 
 ## 👨‍💻 Sobre Mim
 
-Opa, me chamo **Pedro Lucas**, mais conhecido como **Pedin**. Sou um **Software Engineer** apaixonado por engenharia, arquitetura e construção de software.
+Opa, me chamo **Pedro Lucas**, mais conhecido como **Pedin**, **estudante do Ensino Médio**. Sou um **Software Engineer** apaixonado por engenharia, arquitetura e construção de software.
 
 Gosto de tirar ideias complexas do papel e transformar em sistemas bem estruturados, previsíveis e fáceis de evoluir, de aplicações em **Java ☕︎** e APIs até bots de automação e soluções sob medida.
 

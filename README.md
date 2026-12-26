@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Pedro Lucas · Bereshit Host" />
+<img src="./header.svg?v=ac9733d0" width="100%" alt="Pedro Lucas · Bereshit Host" />
 
 ### ⚡ Java · Infraestrutura de Hosts · Bots · Sites & Plataformas
 

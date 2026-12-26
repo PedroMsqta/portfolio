@@ -1,25 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none">
   <defs>
     <linearGradient id="bgCard" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060a13"/>
-      <stop offset="55%" stop-color="#0a162c"/>
-      <stop offset="100%" stop-color="#050e1f"/>
+      <stop offset="0%" stop-color="#101010" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0.98"/>
     </linearGradient>
-    <radialGradient id="blueGlow" cx="76%" cy="50%" r="46%">
-      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.36"/>
-      <stop offset="65%" stop-color="#1d4ed8" stop-opacity="0.1"/>
-      <stop offset="100%" stop-color="#060a13" stop-opacity="0"/>
-    </radialGradient>
     <linearGradient id="borderBlue" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.9"/>
+      <stop offset="0%" stop-color="#1065e5" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#3f8cff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1065e5" stop-opacity="0.88"/>
     </linearGradient>
-    <pattern id="gridLines" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#3b82f6" stroke-opacity="0.08" stroke-width="1"/>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1065e5" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="lineFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3f8cff"/>
+      <stop offset="100%" stop-color="#3f8cff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#3f8cff" fill-opacity="0.24"/>
     </pattern>
-    <filter id="cloudGlow" x="-45%" y="-45%" width="190%" height="190%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
+    <filter id="coreGlow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -27,34 +29,80 @@
     </filter>
   </defs>
 
-  <rect x="8" y="8" width="1184" height="294" rx="26" fill="url(#bgCard)"/>
-  <rect x="8" y="8" width="1184" height="294" rx="26" fill="url(#gridLines)"/>
-  <rect x="8" y="8" width="1184" height="294" rx="26" fill="url(#blueGlow)"/>
-  <rect x="9" y="9" width="1182" height="292" rx="25" stroke="url(#borderBlue)" stroke-width="2"/>
+  <!-- Card base (espelho de .bereshit-store-welcome) -->
+  <rect x="6" y="6" width="1188" height="298" rx="22" fill="url(#bgCard)"/>
+  <rect x="6" y="6" width="1188" height="298" rx="22" fill="url(#dotGrid)"/>
+  <rect x="7" y="7" width="1186" height="296" rx="21" stroke="url(#borderBlue)" stroke-width="1.8"/>
 
-  <circle cx="920" cy="170" r="215" stroke="#3b82f6" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+  <!-- Anéis concêntricos superiores direitos (::before) -->
+  <g transform="translate(1080, -35)" stroke="#3f8cff" fill="none">
+    <circle r="165" stroke-opacity="0.16" stroke-width="1.5"/>
+    <circle r="192" stroke-opacity="0.08" stroke-width="1.5"/>
+    <circle r="222" stroke-opacity="0.05" stroke-width="1.5"/>
+    <circle r="256" stroke-opacity="0.03" stroke-width="1.5"/>
+  </g>
 
-  <rect x="52" y="38" width="236" height="34" rx="17" fill="#0c1629" stroke="#3b82f6" stroke-opacity="0.55"/>
-  <circle cx="74" cy="55" r="5" fill="#3b82f6">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  <!-- Pill (.bsw-label) -->
+  <rect x="44" y="34" width="198" height="30" rx="15" fill="#1065e5" fill-opacity="0.14" stroke="#3f8cff" stroke-opacity="0.72" stroke-width="1.5"/>
+  <circle cx="63" cy="49" r="4.5" fill="#3f8cff" filter="url(#coreGlow)">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <text x="90" y="60" fill="#dbeafe" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="0.08em">BERESHIT HOST ☁︎</text>
+  <text x="78" y="53" fill="#3f8cff" font-family="'Space Grotesk', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.8">
+    BERESHIT HOST ☁︎
+  </text>
 
-  <text x="52" y="138" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="56" font-weight="850" letter-spacing="-0.03em">Pedro Lucas</text>
-  <text x="54" y="178" fill="#60a5fa" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" letter-spacing="0.02em">SOFTWARE ENGINEER &amp; HOSTING SPECIALIST</text>
-  <text x="54" y="212" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">Java · Infraestrutura de Hosts · Bots · Sites &amp; Plataformas</text>
+  <!-- Título (.bsw-title com 2ª linha vazada) -->
+  <text x="44" y="122" fill="#ffffff" font-family="'Space Grotesk', system-ui, -apple-system, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">
+    Pedro Lucas
+  </text>
+  <text x="44" y="170" fill="none" stroke="#3f8cff" stroke-width="1.5" font-family="'Space Grotesk', system-ui, -apple-system, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.2">
+    Bereshit Host.
+  </text>
 
-  <line x1="54" y1="256" x2="176" y2="256" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"/>
-  <text x="192" y="261" fill="#60a5fa" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="0.12em">TECNOLOGIA SEM LIMITES</text>
-  <text x="760" y="272" fill="#64748b" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-style="italic">Founder of Bereshit Host</text>
+  <!-- Descrição (.bsw-description) -->
+  <text x="44" y="208" fill="#c8c8c8" font-family="'Space Grotesk', system-ui, -apple-system, sans-serif" font-size="16">
+    Software Engineer &amp; Hosting Specialist · Java, Bots, APIs &amp; Infraestrutura.
+  </text>
 
-  <g transform="translate(945, 155)">
+  <!-- Assinatura (.bsw-signature) -->
+  <rect x="44" y="246" width="38" height="2.5" rx="1" fill="url(#lineFade)"/>
+  <text x="94" y="252" fill="#3f8cff" font-family="'Space Grotesk', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">
+    TECNOLOGIA SEM LIMITES
+  </text>
+
+  <!-- Rodapé (.bsw-bottom) -->
+  <text x="1152" y="284" text-anchor="end" fill="#9a9a9a" font-family="'Space Grotesk', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="2">
+    Desenvolvida por Pedro Lucas.
+  </text>
+
+  <!-- Visual da direita (.bsw-visual: órbitas + estrelas + core ☁) -->
+  <g transform="translate(970, 155)">
+    <!-- Órbita 1 -->
+    <ellipse cx="0" cy="0" rx="108" ry="42" stroke="#3f8cff" stroke-opacity="0.48" stroke-width="1.4" transform="rotate(-22)">
+      <animateTransform attributeName="transform" type="rotate" values="-22 0 0; 338 0 0" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <!-- Órbita 2 -->
+    <ellipse cx="0" cy="0" rx="90" ry="34" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.2" transform="rotate(28)">
+      <animateTransform attributeName="transform" type="rotate" values="28 0 0; -332 0 0" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Estrelas -->
+    <text x="72" y="-68" fill="#3f8cff" font-size="22" font-family="system-ui, sans-serif">
+      ✳
+      <animate attributeName="opacity" values="1;0.25;1" dur="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="-82" y="76" fill="#3f8cff" font-size="16" font-family="system-ui, sans-serif">
+      ✦
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" begin="1s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- Sombra + Core flutuante -->
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-9; 0,0" dur="3.4s" repeatCount="indefinite"/>
-      <rect x="-66" y="-66" width="132" height="132" rx="30" fill="#091326" fill-opacity="0.88" stroke="#60a5fa" stroke-opacity="0.72" stroke-width="2" filter="url(#cloudGlow)"/>
-      <path d="M-34 20 H30 A18 18 0 0 0 32 -16 A25 25 0 0 0 -18 -22 A20 20 0 0 0 -34 20 Z" fill="#0f172a" stroke="#60a5fa" stroke-width="3.6" stroke-linejoin="round" filter="url(#cloudGlow)">
-        <animateTransform attributeName="transform" type="translate" values="0,2; 0,-4; 0,2" dur="2.6s" repeatCount="indefinite"/>
-      </path>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-12; 0,0" dur="4s" repeatCount="indefinite"/>
+      <rect x="-42" y="-36" width="96" height="96" rx="25" fill="#000000" fill-opacity="0.55" transform="translate(10, 12)"/>
+      <rect x="-48" y="-48" width="96" height="96" rx="25" fill="url(#coreGrad)" stroke="#3f8cff" stroke-width="2.2" filter="url(#coreGlow)"/>
+      <rect x="-39" y="-39" width="78" height="78" rx="17" stroke="#3f8cff" stroke-opacity="0.35" stroke-width="1.2"/>
+      <text x="0" y="16" text-anchor="middle" fill="#3f8cff" font-size="40" font-weight="700" font-family="system-ui, sans-serif" filter="url(#coreGlow)">☁</text>
     </g>
   </g>
 </svg>

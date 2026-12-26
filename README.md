@@ -10,7 +10,7 @@
 
 ## 👨‍💻 Sobre Mim
 
-Sou **Pedro Lucas**, desenvolvedor com foco em **Java** e fundador da **Bereshit Host**. Atuo na arquitetura, deploy e manutenção de ambientes de hospedagem, bots de automação, aplicações web e plataformas sob medida — priorizando estabilidade, segurança em Linux, baixa latência e código organizado.
+Opa, me chamo **Pedro Lucas**, mais conhecido como **Pedin**. Sou um Desenvolvedor com foco em **Java ☕︎**, infraestrutura e fundador da **Bereshit Host ☁︎**. Transformo ambientes Linux, painéis de hospedagem, bots de automação, APIs e plataformas sob medida em sistemas estáveis, rápidos e prontos pra aguentar tráfego real.
 
 > *"Consistência técnica e infraestrutura limpa vencem qualquer improviso."*
 

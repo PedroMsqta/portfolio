@@ -14,22 +14,21 @@ Opa, me chamo **Pedro Lucas**, mais conhecido como **Pedin**. Sou um **Software 
 
 Gosto de tirar ideias complexas do papel e transformar em sistemas bem estruturados, previsíveis e fáceis de evoluir, de aplicações em **Java ☕︎** e APIs até bots de automação e soluções sob medida.
 
-A **Bereshit Host ☁︎** é a minha plataforma onde tudo isso se conecta — engenharia, aplicações e hospedagem trabalhando juntos com código limpo, estabilidade e foco em quem usa no dia a dia.
 
-## 🌐 Plataforma Bereshit
+## 🌐 Sobre a Plataforma
 
-Plataforma independente idealizada e construída por mim para centralizar tudo o que eu desenvolvo: engenharia de software, aplicações em **Java ☕︎**, bots, APIs, lojas virtuais e ambientes de hospedagem.
+A **Bereshit Host ☁︎** é a minha plataforma independente onde tudo o que eu construo se conecta: engenharia de software, aplicações em **Java ☕︎**, bots, APIs, lojas virtuais e ambientes de hospedagem.
 
-para colocar bots, APIs ou sites no ar em poucos minutos com um fluxo direto e fácil de operar.
-Foco em baixa latência, estabilidade, organização de código e suporte próximo.
-Projeto em evolução contínua — sem formalização de CNPJ por enquanto, mas com rigor técnico de verdade.
+- Fluxo direto para colocar bots, APIs ou sites no ar com organização e praticidade.
+- Projeto em evolução contínua, ainda sem CNPJ formalizado, mas tratado com rigor técnico e código limpo.
 
-## ☁️ Hospedagem & Operação
+## ☁️ Sobre a Hospedagem
 
-Camada prática da plataforma voltada para rodar projetos no dia a dia com previsibilidade.
+Camada da plataforma voltada para manter aplicações, painéis e projetos online com estabilidade e baixa latência.
 
-Provisionamento e manutenção de instâncias, painéis e serviços com atenção a desempenho.
-Estrutura pensada para acompanhar testes, lançamentos e demandas reais da comunidade.
+- Provisionamento, deploy, monitoramento e manutenção contínua com foco em desempenho.
+- Estrutura pensada para acompanhar testes, lançamentos e demandas reais do dia a dia.
+
 ---
 
 ## 🎯 Objetivos Profissionais

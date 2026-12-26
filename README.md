@@ -16,16 +16,20 @@ Gosto de tirar ideias complexas do papel e transformar em sistemas bem estrutura
 
 A **Bereshit Host ☁︎** é a minha plataforma onde tudo isso se conecta — engenharia, aplicações e hospedagem trabalhando juntos com código limpo, estabilidade e foco em quem usa no dia a dia.
 
-### 🌐 Plataforma
-- Centraliza soluções, integrações, bots, APIs e serviços digitais sob uma mesma base de engenharia.
-- Foco em arquitetura modular, organização de código e evolução contínua sem gambiarra.
+## 🌐 Plataforma Bereshit
 
-### ☁️ Hospedagem
-- Infraestrutura voltada para manter aplicações, painéis e projetos online com estabilidade e baixa latência.
-- Rotina de deploy, monitoramento e manutenção pensada para não cair na hora do aperto.
+Plataforma independente idealizada e construída por mim para centralizar tudo o que eu desenvolvo: engenharia de software, aplicações em **Java ☕︎**, bots, APIs, lojas virtuais e ambientes de hospedagem.
 
-> *"Consistência técnica e infraestrutura limpa vencem qualquer improviso."*
+para colocar bots, APIs ou sites no ar em poucos minutos com um fluxo direto e fácil de operar.
+Foco em baixa latência, estabilidade, organização de código e suporte próximo.
+Projeto em evolução contínua — sem formalização de CNPJ por enquanto, mas com rigor técnico de verdade.
 
+## ☁️ Hospedagem & Operação
+
+Camada prática da plataforma voltada para rodar projetos no dia a dia com previsibilidade.
+
+Provisionamento e manutenção de instâncias, painéis e serviços com atenção a desempenho.
+Estrutura pensada para acompanhar testes, lançamentos e demandas reais da comunidade.
 ---
 
 ## 🎯 Objetivos Profissionais

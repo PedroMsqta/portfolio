@@ -12,9 +12,17 @@
 
 Opa, me chamo **Pedro Lucas**, mais conhecido como **Pedin**. Sou um **Software Engineer** apaixonado por engenharia, arquitetura e construção de software.
 
-Gosto de tirar ideias complexas do papel e transformar em sistemas bem estruturados, previsíveis e fáceis de evoluir — de aplicações em **Java ☕︎** e APIs até bots de automação e plataformas sob medida.
+Gosto de tirar ideias complexas do papel e transformar em sistemas bem estruturados, previsíveis e fáceis de evoluir, de aplicações em **Java ☕︎** e APIs até bots de automação e soluções sob medida.
 
-Na **Bereshit Host ☁︎**, coloco isso em prática todos os dias: código limpo, resiliência, boa experiência de uso e soluções pensadas para durar.
+A **Bereshit Host ☁︎** é a minha plataforma onde tudo isso se conecta — engenharia, aplicações e hospedagem trabalhando juntos com código limpo, estabilidade e foco em quem usa no dia a dia.
+
+### 🌐 Plataforma
+- Centraliza soluções, integrações, bots, APIs e serviços digitais sob uma mesma base de engenharia.
+- Foco em arquitetura modular, organização de código e evolução contínua sem gambiarra.
+
+### ☁️ Hospedagem
+- Infraestrutura voltada para manter aplicações, painéis e projetos online com estabilidade e baixa latência.
+- Rotina de deploy, monitoramento e manutenção pensada para não cair na hora do aperto.
 
 > *"Consistência técnica e infraestrutura limpa vencem qualquer improviso."*
 
